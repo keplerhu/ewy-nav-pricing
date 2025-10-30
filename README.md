@@ -132,9 +132,9 @@ To replicate the results, replace `data/` with equivalent public data sources su
 
 ## Contact
 
-If you have questions or would like to collaborate on ETF pricing or cross-market modeling, feel free to reach out.  
+If you have questions, feel free to reach out.  
 **Author:** Kepler Huntress  
-**University of Michigan – Quantitative Research Project Portfolio**
+**University of Michigan – 
 
 
 
